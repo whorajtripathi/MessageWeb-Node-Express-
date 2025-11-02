@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InfoTab</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1>Info</h1>
+
+    <%for(post of posts){ %>
+        <div class="post">
+            <h3 class="name">name: @<%= post.name %></h3>
+            <h4 class="roll">roll:<%= post.roll %></h4>
+            <a href="http://localhost:8080/posts/<%= post.id %>">Read More</a>
+        </div>
+        
+    <%} %>
+
+    <a href="http://localhost:8080/posts/new">Add more</a>
+</body>
+</html>
